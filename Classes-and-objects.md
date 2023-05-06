@@ -4,7 +4,7 @@
 * Class body [optional]
 
 ### Class members:
-* Constructors and initializer blocks (described [here]())
+* Constructors and initializer blocks (described [here](Class-constructors))
 * Functions
 * Properties
 * Nested classes
