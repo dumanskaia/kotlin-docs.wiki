@@ -1,0 +1,33 @@
+### Class declaration consists of:
+* Class name
+* Class header [optional]
+* Class body [optional]
+
+### Class members:
+* Constructors and initializer blocks (described [here]())
+* Functions
+* Properties
+* Nested classes
+* Inner classes
+* Object declarations
+
+### There are the following types of classes:
+* Simple class
+* Data class
+* Enum class
+* Annotation class
+
+### Other kinds of classes:
+* [Abstract class]()
+* Nested class
+* Inner class
+* Local class
+* Sealed class
+* Inline class
+* Value class
+* Anonymous class
+* Object
+* Companion object
+
+#### Used in:
+* Home
