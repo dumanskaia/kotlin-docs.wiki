@@ -18,7 +18,7 @@
 * Annotation class
 
 ### Other kinds of classes:
-* [Abstract class]()
+* [Abstract class](Abstract-classes)
 * Nested class
 * Inner class
 * Local class
