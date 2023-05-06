@@ -7,4 +7,4 @@
 * Hard keywords cannot be used as an identifier
 
 #### Used in:
-* [Table of contents](Table-of-contents)
+* Home
