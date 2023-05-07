@@ -22,7 +22,7 @@
 * Nested class
 * Inner class
 * Local class
-* Sealed class
+* [Sealed class](Sealed-classes-and-interfaces)
 * Inline class
 * Value class
 * Anonymous class
