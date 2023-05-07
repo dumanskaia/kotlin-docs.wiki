@@ -6,7 +6,7 @@
 ### Class members:
 * Constructors and initializer blocks (described [here](Class-constructors))
 * Functions
-* Properties
+* [Properties](Properties)
 * Nested classes
 * Inner classes
 * Object declarations
