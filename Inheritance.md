@@ -7,13 +7,16 @@
         * `open` modifier
         * all-open annotation
     * it's abstract
-        * "abstract" modifier
+        * `abstract` modifier
         * sealed class/interface is implicitly abstract
     * it's not
         * data class
         * enum class
         * annotation class
         * object
+
+### [Properties and member function inheritance](Properties-and-member-function-inheritance)
+
 
 #### Used in:
 * Home
