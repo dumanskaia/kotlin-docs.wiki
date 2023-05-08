@@ -20,6 +20,43 @@
     `private set`
 * If properties have a non-null type, they must be initialized in the constructor
 
+### Compile-time constants﻿
+* `const` modifier
+* requirements for the property [&]
+    *  must be 
+        * top level property
+        * member of an object declaration
+        * member of a companion object declaration
+    * type is `String` or primitive type
+    * cannot be a custom getter
+* can be used in annotations
+
+### Late-initialized properties and variables
+* `lateinit` modifier
+* only for
+    * `var` properties declared inside the body of a class [&]
+        * not in the primary constructor
+        * property does not have a custom getter or setter
+    * top-level `var` properties
+    * local `var` variables
+* `isInitialized()` method
+    * to check if the property is initialized
+    * this check is only available for properties that are lexically accessible when declared
+        * in the same type
+        * in one of the outer types
+        * at top level in the same file
+
+### [Overriding properties](Properties-and-member-function-inheritance)
+
+### Properties in interfaces
+* Properties
+    * are abstract
+    * have implementations for accessors
+    * can't have backing field
+* Interface members are open by default (so no need to add the "open" modifier explicitly)
+* If a function has no body it's considered as abstract by default
+* [Overriding rule](Properties-and-member-function-inheritance#overriding-rule)
+ 
 
 #### Used in:
 * [Classes and objects](Classes-and-objects)
