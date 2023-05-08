@@ -19,12 +19,12 @@ Properties and member function inheritance
 * `super`
 * `super@Outer`: to access the superclass of the outer class inside an inner class
 
-### Special cases
-* Overriding rule: 
-If a class inherits multiple implementations of the same member from its immediate superclasses, it must override this member and provide its own implementation. 
-To denote the supertype from which the inherited implementation is taken, use super qualified by the supertype name in angle brackets, such as `super<Base>`
+### Special cases:
 * It's possible to override a non-abstract open member with an abstract one.
 
+#### Overriding rule: 
+If a class inherits multiple implementations of the same member from its immediate superclasses, it must override this member and provide its own implementation. 
+To denote the supertype from which the inherited implementation is taken, use super qualified by the supertype name in angle brackets, such as `super<Base>`
 
 #### Used in:
 * [Inheritance](Inheritance)
