@@ -1,6 +1,7 @@
 ### Kotlin specification:
 * [Identifiers](Identifiers)
 * [Classes and objects](Classes-and-objects)
+* [Interfaces](Interfaces)
 * [Inheritance](Inheritance)
 
 ### How the compiler works:
