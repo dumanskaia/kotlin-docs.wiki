@@ -5,7 +5,7 @@
 * A class can be inherited from if
     * it's open
         * `open` modifier
-        * all-open annotation
+        * [all-open annotation](Annotations#all-open-annotations)
     * it's abstract
         * `abstract` modifier
         * sealed class/interface is implicitly abstract
