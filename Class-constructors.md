@@ -26,6 +26,8 @@
     * use the keyword `super`
 * Can have a body (since 1.9.0)
 * The code in all initializer blocks and property initializers is executed before the body of the secondary constructor.
+* [Annotations](Annotations) can't have a secondary constructor
+* Objects can't have a secondary constructor
 
 ### Special cases:
 * If a non-abstract class does not declare any constructors (primary or secondary), it will have a generated primary constructor with no arguments. The visibility of the constructor will be public.
