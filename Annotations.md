@@ -72,3 +72,4 @@
     * data class is not supported
 #### Used in:
 * Home
+* [Inheritance](Inheritance)
