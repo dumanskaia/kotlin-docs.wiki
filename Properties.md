@@ -52,11 +52,16 @@
 * Properties
     * are abstract
     * have implementations for accessors
-    * can't have backing field
+    * can't have a backing field
 * Interface members are open by default (so no need to add the "open" modifier explicitly)
 * If a function has no body it's considered as abstract by default
 * [Overriding rule](Properties-and-member-function-inheritance#overriding-rule)
  
+### Extension properties 
+* aren't allowed locally, they're allowed at a top-level or class level
+* do not insert members into classes
+* do not have a backing field
+* do not have default accessors: `val House.number = 1 // error: initializers are not allowed for extension properties`
 
 #### Used in:
 * [Classes and objects](Classes-and-objects)
